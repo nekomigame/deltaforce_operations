@@ -14,8 +14,11 @@
 - *（現在ドキュメントはありません）*
 
 ### `02_maps/` — マップ攻略・スポーン・脱出地点
-- [零号ダム（Zero Dam）：プレイヤー初期スポーン地点と初動ガイド](./02_maps/zero_dam.md)（更新日: 2026-12-09）
-  - 関連画像: [zero_dam_spawns.png](./02_maps/zero_dam_spawns.png)
+- [零号ダム（Zero Dam）：プレイヤー初期スポーン地点と初動ガイド](./02_maps/zero_dam.md)（更新日: 2026-12-09 / 関連画像: [zero_dam_spawns.png](./02_maps/zero_dam_spawns.png)）
+- [長弓渓谷（Layali Grove）：プレイヤー初期スポーン地点と初動ガイド](./02_maps/layali_grove.md)（更新日: 2026-12-09 / 関連画像: [layali_grove_spawns.png](./02_maps/layali_grove_spawns.png)）
+- [宇宙基地（Space City）：プレイヤー初期スポーン地点と初動ガイド](./02_maps/space_city.md)（更新日: 2026-12-09 / 関連画像: [space_city_spawns.png](./02_maps/space_city_spawns.png)）
+- [ブラケッシュ（Brakkesh）：プレイヤー初期スポーン地点と初動ガイド](./02_maps/brakkesh.md)（更新日: 2026-12-09 / 関連画像: [brakkesh_spawns.png](./02_maps/brakkesh_spawns.png)）
+- [潮汐監獄（Tide Prison）：プレイヤー初期スポーン地点と初動ガイド](./02_maps/tide_prison.md)（更新日: 2026-12-09 / 関連画像: [tide_prison_spawns.png](./02_maps/tide_prison_spawns.png)）
 
 ### `03_operators/` — 兵科・オペレーター解説
 オペレーションズにおける各兵科・オペレーターのスキル挙動、立ち回り、評価。
